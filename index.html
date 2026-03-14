@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Michelin Reality: Global Standard or Regional Club?</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+</head>
+<body>
+    <div id="visualization-container">
+        <div class="header">
+            <h2>The Geographic Illusion</h2>
+            <p>The Michelin Guide is marketed as the definitive worldwide dining standard. The data shows a different reality. The map below plots every recognized restaurant. Instead of global coverage, we see extreme geographic clustering. Awards are heavily concentrated in Europe, East Asia, and major North American cities. Entire continents are largely ignored. This visual concentration implies the guide acts more as a regional tourism board than a global authority.</p>
+        </div>
+        <div id="map-wrapper">
+            <div id="legend"></div>
+            <div id="map"></div>
+        </div>
+        
+        <div id="bar-chart-panel" class="chart-panel">
+            <div class="panel-header">
+                <h3>Cultural Monopoly by View</h3>
+                <button id="filter-view-btn" class="minimalist-btn">Filter Chart by Map View</button>
+            </div>
+            <p style="color: #666; font-size: 0.95rem; margin-top: 0; margin-bottom: 1.5rem;">Geographic clustering impacts cuisine representation. Use the button above to filter the chart based on your current map view. Zooming into specific regions reveals few local foods cuisine and the global aggregate tells a different story. Broad fine-dining labels like Modern Cuisine, Creative, and Contemporary dominate the top spots, followed by established staples like Japanese and French. This shows the guide favors traditional high-end dining formats over a true global representation of local food cultures.</p>
+            <div id="cuisine-bar-chart"></div>
+        </div>
+
+        <div id="price-chart-panel" class="chart-panel">
+            <div class="panel-header">
+                <h3>Multiple Views: The Economic Counterargument</h3>
+            </div>
+            <p style="color: #666; font-size: 0.95rem; margin-top: 0; margin-bottom: 1.5rem;">We can use the same dataset to argue a counterpoint. Michelin is geographically and culturally exclusive, but it is shedding its reputation as a guide strictly for the rich. The chart below illustrates this. Two and three-star establishments remain exclusively expensive, but the vast majority of the guide now consists of Bib Gourmand and 1-Star restaurants. These lower tiers consist of affordable options with 1 or 2 price symbols, let alone Michelin-Selected restaurants not included in this study. The data shows Michelin is democratizing its brand to include everyday dining.</p>
+            <div id="price-bar-chart"></div>
+        </div>
+
+        <div id="tooltip" class="tooltip"></div>
+        
+        <div class="footer" style="margin-top: 3rem; padding-top: 1rem; border-top: 1px solid #eaeaea; font-size: 0.85rem; color: #666;">
+            <p><strong>Original Data Story Remixed:</strong> <a href="https://medium.com/@thomaspernet/behind-the-stars-exploring-economic-cultural-and-geographic-influences-on-michelin-restaurants-b6253d67b287" target="_blank">"Behind the Stars: Exploring Economic, Cultural, and Geographic Influences on Michelin Restaurants"</a> by Thomas Pernet</p>            
+            <p><strong>Data Source:</strong> <a href="https://github.com/ngshiheng/michelin-my-maps" target="_blank">Michelin Guide Open Source Database</a> by ngshiheng</p>
+            <p><strong>AI Usage Citation:</strong> Gemini 3.1 Pro was used to reteach me web development and support code organizing, identifiers naming, D3.js debugging, and Leaflet.js integration</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
